@@ -1,7 +1,7 @@
 namespace verify_z3;
 
 import std;
-import .internal.core;
+import .internal.verify_z3_core;
 
 struct SatResult {
     ok:      bool = false,
@@ -24,8 +24,8 @@ fn check_sat(a_lo: i64, a_hi: i64, b_lo: i64, b_hi: i64, timed_out: bool) -> Sat
     if a_lo > a_hi || b_lo > b_hi {
         return SatResult { ok: false, rc: 2, sat: false, witness: 0 };
     }
-    let lo = core::max_i64(a_lo, b_lo);
-    let hi = core::min_i64(a_hi, b_hi);
+    let lo = verify_z3_core::max_i64(a_lo, b_lo);
+    let hi = verify_z3_core::min_i64(a_hi, b_hi);
     if lo <= hi {
         return SatResult { ok: true, rc: 0, sat: true, witness: lo };
     }

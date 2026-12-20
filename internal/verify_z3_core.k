@@ -1,4 +1,4 @@
-namespace core;
+namespace verify_z3_core;
 
 import std;
 

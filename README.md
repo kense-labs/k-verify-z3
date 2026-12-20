@@ -1,6 +1,6 @@
 # k-verify-z3
 
-K0870 · 求解器绑定 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0870 · 求解器绑定 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 有界整数区间约束可满足性求解器，对交集约束 [a_lo, a_hi] ∩ [b_lo, b_hi] 给出 sat/unsat 见证解，求解超时绝不视为可满足。
 
@@ -11,7 +11,7 @@ K0870 · 求解器绑定 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import verify_z3;`：
 
 ```sh
-k add kense-labs/k-verify-z3 --version "^0.1.0"
+k add kense-labs/k-verify-z3 --version "^0.1.1"
 k lock
 k audit
 ```
